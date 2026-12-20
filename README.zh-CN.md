@@ -137,9 +137,9 @@ Kubernetes 平台，以及私有 AI 基础设施。
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/summer-88/summer-88/output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/summer-88/summer-88/output/github-snake.svg" />
-    <img width="100%" src="https://raw.githubusercontent.com/summer-88/summer-88/output/github-snake.svg" alt="正在吃掉夏天 GitHub 贡献格的贪吃蛇动画" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/summer-88/summer-88/refs/heads/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/summer-88/summer-88/refs/heads/output/github-snake.svg" />
+    <img width="100%" src="https://raw.githubusercontent.com/summer-88/summer-88/refs/heads/output/github-snake.svg" alt="正在吃掉夏天 GitHub 贡献格的贪吃蛇动画" />
   </picture>
 </p>
 

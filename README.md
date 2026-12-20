@@ -137,9 +137,9 @@ Disagree with one? Good — that's a conversation worth having. [Tell me why](ma
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/summer-88/summer-88/output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/summer-88/summer-88/output/github-snake.svg" />
-    <img width="100%" src="https://raw.githubusercontent.com/summer-88/summer-88/output/github-snake.svg" alt="Animated snake eating Tony's GitHub contribution graph" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/summer-88/summer-88/refs/heads/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/summer-88/summer-88/refs/heads/output/github-snake.svg" />
+    <img width="100%" src="https://raw.githubusercontent.com/summer-88/summer-88/refs/heads/output/github-snake.svg" alt="Animated snake eating Tony's GitHub contribution graph" />
   </picture>
 </p>
 
