@@ -1,0 +1,152 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="360" viewBox="0 0 960 360" role="img" aria-label="Tony Xia, Software Architect — animated control-plane banner showing gateway, domain, data and AI layers">
+  <defs>
+    <style>
+      .sans { font-family: "Segoe UI", "Helvetica Neue", Arial, "PingFang SC", "Microsoft YaHei", sans-serif; }
+      .mono { font-family: ui-monospace, "SF Mono", "Cascadia Mono", Consolas, Menlo, monospace; }
+    </style>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0B1729"/>
+      <stop offset="0.55" stop-color="#070E1B"/>
+      <stop offset="1" stop-color="#060A14"/>
+    </linearGradient>
+    <linearGradient id="name" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="0.6" stop-color="#D6F1FF"/>
+      <stop offset="1" stop-color="#67E8F9"/>
+    </linearGradient>
+    <linearGradient id="border" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#38BDF8" stop-opacity="0.55"/>
+      <stop offset="0.5" stop-color="#A78BFA" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#34D399" stop-opacity="0.45"/>
+    </linearGradient>
+    <linearGradient id="bus" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#38BDF8" stop-opacity="0.15"/>
+      <stop offset="0.5" stop-color="#38BDF8" stop-opacity="0.65"/>
+      <stop offset="1" stop-color="#A78BFA" stop-opacity="0.55"/>
+    </linearGradient>
+    <radialGradient id="glowCyan" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#22D3EE" stop-opacity="0.20"/>
+      <stop offset="1" stop-color="#22D3EE" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowViolet" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#8B5CF6" stop-opacity="0.20"/>
+      <stop offset="1" stop-color="#8B5CF6" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowGreen" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#34D399" stop-opacity="0.10"/>
+      <stop offset="1" stop-color="#34D399" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#7DD3FC" stroke-opacity="0.055" stroke-width="1"/>
+    </pattern>
+    <clipPath id="frame"><rect width="960" height="360" rx="22"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#frame)">
+    <rect width="960" height="360" fill="url(#bg)"/>
+    <rect width="960" height="360" fill="url(#grid)"/>
+    <ellipse cx="120" cy="10" rx="360" ry="210" fill="url(#glowCyan)"/>
+    <ellipse cx="900" cy="350" rx="320" ry="240" fill="url(#glowViolet)"/>
+    <ellipse cx="520" cy="400" rx="280" ry="150" fill="url(#glowGreen)"/>
+
+    <!-- window bar -->
+    <g>
+      <circle cx="30" cy="27" r="4.5" fill="#F87171" opacity="0.8"/>
+      <circle cx="46" cy="27" r="4.5" fill="#FBBF24" opacity="0.8"/>
+      <circle cx="62" cy="27" r="4.5" fill="#34D399" opacity="0.8"/>
+      <text x="82" y="31" class="mono" font-size="11" fill="#5B7083" letter-spacing="0.4">tony@control-plane — ~/profile</text>
+      <text x="908" y="31" text-anchor="end" class="mono" font-size="10.5" fill="#5B7083" letter-spacing="1">// reference-topology</text>
+    </g>
+
+    <!-- identity -->
+    <rect x="52" y="71" width="3.5" height="14" rx="1.75" fill="#22D3EE"/>
+    <text x="65" y="83" class="mono" font-size="11.5" font-weight="700" fill="#67E8F9" letter-spacing="2.1">ARCHITECT // BACKEND // PLATFORMS // AI</text>
+
+    <text x="50" y="156" class="sans" font-size="68" font-weight="800" fill="url(#name)" letter-spacing="-1.5">Tony Xia<tspan dx="16" dy="-3" font-size="33" font-weight="500" fill="#8FA6BF" letter-spacing="0"> · 夏天</tspan></text>
+
+    <text x="52" y="197" class="sans" font-size="22" font-weight="700" fill="#F1F5F9">Software Architect</text>
+    <text x="52" y="223" class="sans" font-size="15.5" fill="#9FB3C8">I design backend systems and the platforms they run on.</text>
+
+    <!-- focus pill -->
+    <g>
+      <rect x="52" y="241" width="488" height="30" rx="15" fill="#34D399" fill-opacity="0.07" stroke="#34D399" stroke-opacity="0.3"/>
+      <circle cx="70" cy="256" r="3.2" fill="#34D399">
+        <animate attributeName="opacity" values="1;0.3;1" dur="2.4s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="70" cy="256" r="3.2" fill="none" stroke="#34D399" stroke-opacity="0.6">
+        <animate attributeName="r" values="3.2;9" dur="2.4s" repeatCount="indefinite"/>
+        <animate attributeName="stroke-opacity" values="0.6;0" dur="2.4s" repeatCount="indefinite"/>
+      </circle>
+      <text x="85" y="260" class="mono" font-size="11.2" fill="#A7F3D0">focus: distributed systems · cloud-native platforms · private AI</text>
+    </g>
+
+    <!-- skill anchors -->
+    <line x1="208" y1="297" x2="208" y2="338" stroke="#94A3B8" stroke-opacity="0.2"/>
+    <line x1="392" y1="297" x2="392" y2="338" stroke="#94A3B8" stroke-opacity="0.2"/>
+    <text x="52" y="319" class="sans" font-size="25" font-weight="800" fill="#F1F5F9">Java</text>
+    <text x="52" y="336" class="mono" font-size="9.6" fill="#64748B" letter-spacing="1.1">SPRING · DISTRIBUTED</text>
+    <text x="224" y="319" class="sans" font-size="25" font-weight="800" fill="#F1F5F9">K8s</text>
+    <text x="224" y="336" class="mono" font-size="9.6" fill="#64748B" letter-spacing="1.1">CLOUD-NATIVE · GITOPS</text>
+    <text x="408" y="319" class="sans" font-size="25" font-weight="800" fill="#A78BFA">AI</text>
+    <text x="408" y="336" class="mono" font-size="9.6" fill="#64748B" letter-spacing="1.1">VLLM · RAG · AGENTS</text>
+
+    <!-- pipeline bus -->
+    <line x1="628" y1="80" x2="628" y2="290" stroke="url(#bus)" stroke-width="1.5" stroke-linecap="round"/>
+    <line x1="628" y1="80" x2="648" y2="80" stroke="#2A4668" stroke-width="1.2"/>
+    <line x1="628" y1="150" x2="648" y2="150" stroke="#2A4668" stroke-width="1.2"/>
+    <line x1="628" y1="220" x2="648" y2="220" stroke="#2A4668" stroke-width="1.2"/>
+    <line x1="628" y1="290" x2="648" y2="290" stroke="#2A4668" stroke-width="1.2"/>
+    <circle cx="628" cy="80" r="3" fill="#38BDF8"/>
+    <circle cx="628" cy="150" r="3" fill="#60A5FA"/>
+    <circle cx="628" cy="220" r="3" fill="#2DD4BF"/>
+    <circle cx="628" cy="290" r="3" fill="#A78BFA"/>
+
+    <circle r="2.6" fill="#67E8F9">
+      <animateMotion path="M628,74 L628,296" dur="3.4s" repeatCount="indefinite" begin="0s"/>
+      <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.12;0.85;1" dur="3.4s" repeatCount="indefinite" begin="0s"/>
+    </circle>
+    <circle r="2.6" fill="#A78BFA">
+      <animateMotion path="M628,74 L628,296" dur="3.4s" repeatCount="indefinite" begin="1.13s"/>
+      <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.12;0.85;1" dur="3.4s" repeatCount="indefinite" begin="1.13s"/>
+    </circle>
+    <circle r="2.6" fill="#34D399">
+      <animateMotion path="M628,74 L628,296" dur="3.4s" repeatCount="indefinite" begin="2.27s"/>
+      <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.12;0.85;1" dur="3.4s" repeatCount="indefinite" begin="2.27s"/>
+    </circle>
+
+    <!-- layer 01 -->
+    <g>
+      <rect x="648" y="58" width="260" height="44" rx="11" fill="#0E1A2D" stroke="#1F3A5C"/>
+      <rect x="648" y="68" width="3" height="24" rx="1.5" fill="#38BDF8"/>
+      <text x="662" y="84" class="mono" font-size="10" font-weight="700" fill="#38BDF8">01</text>
+      <text x="686" y="77" class="sans" font-size="11.5" font-weight="700" fill="#E6EDF7" letter-spacing="0.4">EDGE · API GATEWAY</text>
+      <text x="686" y="92" class="mono" font-size="9.7" fill="#7C8DA6">gateway · authn/z · rate limits</text>
+    </g>
+    <!-- layer 02 -->
+    <g>
+      <rect x="648" y="128" width="260" height="44" rx="11" fill="#0E1A2D" stroke="#1F3A5C"/>
+      <rect x="648" y="138" width="3" height="24" rx="1.5" fill="#60A5FA"/>
+      <text x="662" y="154" class="mono" font-size="10" font-weight="700" fill="#60A5FA">02</text>
+      <text x="686" y="147" class="sans" font-size="11.5" font-weight="700" fill="#E6EDF7" letter-spacing="0.4">DOMAIN · DDD SERVICES</text>
+      <text x="686" y="162" class="mono" font-size="9.7" fill="#7C8DA6">DDD · events · state machines</text>
+    </g>
+    <!-- layer 03 -->
+    <g>
+      <rect x="648" y="198" width="260" height="44" rx="11" fill="#0E1A2D" stroke="#1F3A5C"/>
+      <rect x="648" y="208" width="3" height="24" rx="1.5" fill="#2DD4BF"/>
+      <text x="662" y="224" class="mono" font-size="10" font-weight="700" fill="#2DD4BF">03</text>
+      <text x="686" y="217" class="sans" font-size="11.5" font-weight="700" fill="#E6EDF7" letter-spacing="0.4">DATA · CONSISTENCY</text>
+      <text x="686" y="232" class="mono" font-size="9.7" fill="#7C8DA6">Kafka · outbox · Flink CDC</text>
+    </g>
+    <!-- layer 04 -->
+    <g>
+      <rect x="648" y="268" width="260" height="44" rx="11" fill="#0E1A2D" stroke="#1F3A5C"/>
+      <rect x="648" y="278" width="3" height="24" rx="1.5" fill="#A78BFA"/>
+      <text x="662" y="294" class="mono" font-size="10" font-weight="700" fill="#A78BFA">04</text>
+      <text x="686" y="287" class="sans" font-size="11.5" font-weight="700" fill="#E6EDF7" letter-spacing="0.4">AI PLANE · PRIVATE</text>
+      <text x="686" y="302" class="mono" font-size="9.7" fill="#7C8DA6">GPU → vLLM → gateway → agents</text>
+    </g>
+  </g>
+
+  <rect x="0.75" y="0.75" width="958.5" height="358.5" rx="21.5" fill="none" stroke="url(#border)" stroke-width="1.5"/>
+</svg>
